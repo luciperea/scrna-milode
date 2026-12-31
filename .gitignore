@@ -53,3 +53,12 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# R temporary and history files
+.Rhistory
+.RData
+.Ruserdata
+
+# Backup files
+*.backup
+*.bak

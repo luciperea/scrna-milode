@@ -1,28 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this module in your publication, please cite as below."
+message: "If you use this module in your publication, please cite it as below."
 type: software
-title: "Milode"
+title: "MiloDE OmniBenchmark Module"
 abstract: |
-  A module created with OmniBenchmark for computational benchmarking.
+  An OmniBenchmark module for running MiloDE in a benchmark of local
+  differential expression methods for single-cell RNA-seq data.
 authors:
-  - family-names: "Luciperea"
-    given-names: ""
-    email: "luciapereaduran@gmail.com"
+  - family-names: "Perea Duran"
+    given-names: "Lucia"
 date-released: "2026-12-31"
 version: "1.0.0"
 license: GPL-3.0-or-later
-url: "https://github.com/CHANGE_ME/milode"
-repository-code: "https://github.com/CHANGE_ME/milode"
 keywords:
   - bioinformatics
   - computational-biology
   - benchmark
   - omnibenchmark
-  - module
-references:
-  - title: "Original implementation"
-    authors:
-      - family-names: "Luciperea"
-        given-names: ""
-    type: software
-    url: "https://github.com/CHANGE_ME/milode"
+  - single-cell RNA-seq
